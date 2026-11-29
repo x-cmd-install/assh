@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,229 · **Forks**: 160 · **Open issues**: 252 · **Contributors**: 47
+- **Stars**: 3,228 · **Forks**: 160 · **Open issues**: 252 · **Contributors**: 47
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 1 | 9 | 0 | 1 | 1 |
-| last60d | 2026-09-29 | 1 | 1 | 9 | 0 | 2 | 1 |
-| 90d | 2026-08-30 | 1 | 1 | 9 | 0 | 2 | 1 |
-| last180d | 2026-06-01 | 2 | 8 | 10 | 0 | 2 | 15 |
-| 360d | 2025-12-03 | 6 | 11 | 13 | 1 | 4 | 23 |
-| last720d | 2024-12-08 | 6 | 13 | 13 | 2 | 5 | 42 |
+| 30d | 2026-10-30 | 1 | 1 | 9 | 0 | 1 | 1 |
+| last60d | 2026-09-30 | 1 | 1 | 9 | 0 | 2 | 1 |
+| 90d | 2026-08-31 | 1 | 1 | 9 | 0 | 2 | 1 |
+| last180d | 2026-06-02 | 2 | 8 | 10 | 0 | 2 | 13 |
+| 360d | 2025-12-04 | 6 | 11 | 13 | 1 | 4 | 23 |
+| last720d | 2024-12-09 | 6 | 13 | 13 | 2 | 5 | 42 |
 
 ## Release assets
 
@@ -79,6 +79,15 @@ Lowest-scoring checks:
 | [assh_2.17.4_windows_amd64.tar.gz](https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_amd64.tar.gz) | 8.0 MiB | `native/win/x64` |
 | [assh_2.17.4_windows_arm64.tar.gz](https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_arm64.tar.gz) | 7.3 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/assh). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.17.4` | ✅ latest |
+| Nix unstable | `2.17.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +97,4 @@ Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:42:43Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:16:36Z._
