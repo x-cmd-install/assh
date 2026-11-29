@@ -14,8 +14,8 @@
   srcname: assh-bin
   binname: assh-bin
   visiblename: assh-bin
-  version: 2.17.3
-  origversion: 2.17.3-1
+  version: 2.17.4
+  origversion: 2.17.4-1
   status: newest
   summary: make your ssh client smarter
   maintainers:
@@ -50,7 +50,7 @@
 - repo: homebrew
   srcname: assh
   visiblename: assh
-  version: 2.17.3
+  version: 2.17.4
   origversion: null
   status: newest
   summary: Advanced SSH config - Regex, aliases, gateways, includes and dynamic hosts
@@ -65,7 +65,7 @@
   srcname: sysutils/assh
   binname: assh
   visiblename: assh
-  version: 2.17.3
+  version: 2.17.4
   origversion: null
   status: newest
   summary: Make your ssh client smarter
@@ -135,7 +135,7 @@
   visiblename: assh
   version: 2.17.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Advanced SSH config - Regex, aliases, gateways, includes and dynamic hosts
   maintainers:
     - fallback-mnt-nix@repology
