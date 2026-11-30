@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 1 | 9 | 0 | 1 | 1 |
-| last60d | 2026-09-30 | 1 | 1 | 9 | 0 | 2 | 1 |
-| 90d | 2026-08-31 | 1 | 1 | 9 | 0 | 2 | 1 |
-| last180d | 2026-06-02 | 2 | 8 | 10 | 0 | 2 | 13 |
-| 360d | 2025-12-04 | 6 | 11 | 13 | 1 | 4 | 23 |
-| last720d | 2024-12-09 | 6 | 13 | 13 | 2 | 5 | 42 |
+| 30d | 2026-10-31 | 1 | 1 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 1 | 1 | 9 | 0 | 1 | 0 |
+| 90d | 2026-09-01 | 1 | 1 | 9 | 0 | 2 | 0 |
+| last180d | 2026-06-03 | 2 | 6 | 10 | 0 | 2 | 0 |
+| 360d | 2025-12-05 | 6 | 11 | 13 | 1 | 4 | 0 |
+| last720d | 2024-12-10 | 6 | 13 | 13 | 2 | 5 | 42 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:16:36Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:10:40Z._
