@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8331514,
       "digest": "sha256:f49c0eaceaf3aaf2f1a0e8e91e2424ccf3cc57d49819b4416a2673d9a25e148e",
-      "download_count": 32,
+      "download_count": 41,
       "created_at": "2026-11-26T16:35:42Z",
       "updated_at": "2026-11-26T16:35:43Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8376198,
       "digest": "sha256:1c98bebe05251724693d6ae7ec911f62e16c955cc09453b14c6c29601b1a372b",
-      "download_count": 422,
+      "download_count": 464,
       "created_at": "2026-11-26T16:35:44Z",
       "updated_at": "2026-11-26T16:35:45Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7634742,
       "digest": "sha256:926effa94b2de72e168390ba2db8626b44c9176ed15a6af21b8bdb11fe643763",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-11-26T16:35:42Z",
       "updated_at": "2026-11-26T16:35:43Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8333961,
       "digest": "sha256:ef25dddd9690ba4db64f5df82b2f85dfe45d0076581b60165651838f9ce26c31",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-26T16:35:43Z",
       "updated_at": "2026-11-26T16:35:44Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_386.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8400109,
       "digest": "sha256:d0b4e3eeed0ebc0285da39b6d65b41110cff89c5957b946309026298288a5300",
-      "download_count": 34,
+      "download_count": 43,
       "created_at": "2026-11-26T16:35:44Z",
       "updated_at": "2026-11-26T16:35:44Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_amd64.tar.gz"
