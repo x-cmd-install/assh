@@ -24,6 +24,16 @@ Total: **5,616** lines of code across **88** files in the top 5 languages.
 | Dockerfile | 25 | 4 | 2 | 1 |
 | Sh | 23 | 2 | 11 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.5 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/17 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/moul/assh>
@@ -48,12 +58,12 @@ Total: **5,616** lines of code across **88** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 1 | 9 | 0 | 1 | 1 |
-| last60d | 2026-10-10 | 1 | 1 | 9 | 0 | 1 | 1 |
-| 90d | 2026-09-10 | 1 | 1 | 9 | 0 | 2 | 1 |
-| last180d | 2026-06-12 | 2 | 6 | 10 | 0 | 2 | 13 |
-| 360d | 2025-12-14 | 6 | 11 | 13 | 1 | 4 | 23 |
-| last720d | 2024-12-19 | 6 | 13 | 13 | 2 | 5 | 42 |
+| 30d | 2026-11-10 | 1 | 1 | 9 | 0 | 1 | 1 |
+| last60d | 2026-10-11 | 1 | 1 | 9 | 0 | 1 | 1 |
+| 90d | 2026-09-11 | 1 | 1 | 9 | 0 | 2 | 1 |
+| last180d | 2026-06-13 | 2 | 6 | 10 | 0 | 2 | 13 |
+| 360d | 2025-12-15 | 6 | 11 | 13 | 1 | 4 | 23 |
+| last720d | 2024-12-20 | 6 | 13 | 13 | 2 | 5 | 42 |
 
 ## Release assets
 
@@ -69,6 +79,15 @@ Total: **5,616** lines of code across **88** files in the top 5 languages.
 | [assh_2.17.4_windows_amd64.tar.gz](https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_amd64.tar.gz) | 8.0 MiB | `native/win/x64` |
 | [assh_2.17.4_windows_arm64.tar.gz](https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_arm64.tar.gz) | 7.3 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/assh). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.17.4` | ✅ latest |
+| Nix unstable | `2.17.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +97,4 @@ Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:29:02Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:41:58Z._
