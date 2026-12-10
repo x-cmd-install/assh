@@ -40,7 +40,7 @@
   binname: assh
   visiblename: security/assh
   version: 2.15.0
-  origversion: 2.15.0_42
+  origversion: 2.15.0_43
   status: outdated
   summary: Smart SSH client wrapper
   maintainers:
@@ -130,6 +130,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: assh
+  visiblename: assh
+  version: 2.17.3
+  origversion: null
+  status: outdated
+  summary: Advanced SSH config - Regex, aliases, gateways, includes and dynamic hosts
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: assh
   visiblename: assh
@@ -141,14 +152,3 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: parabola
-  subrepo: pcr
-  srcname: assh
-  binname: assh
-  visiblename: assh
-  version: "2.3"
-  origversion: 2.3-1
-  status: outdated
-  summary: SSH client which uses SSL proxies to establish anonymous connections
-  licenses:
-    - GPL
