@@ -24,6 +24,16 @@ Total: **5,616** lines of code across **88** files in the top 5 languages.
 | Dockerfile | 25 | 4 | 2 | 1 |
 | Sh | 23 | 2 | 11 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.5 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/17 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/moul/assh>
@@ -38,22 +48,22 @@ Total: **5,616** lines of code across **88** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,234 · **Forks**: 160 · **Open issues**: 252 · **Contributors**: 47
+- **Stars**: 3,234 · **Forks**: 160 · **Open issues**: 253 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 259 · **Open PRs**: 13 · **Closed issues**: 154 · **Open issues**: 98 · **Commits**: 859
+- **Releases**: 38 · **Merged PRs**: 259 · **Open PRs**: 13 · **Closed issues**: 154 · **Open issues**: 99 · **Commits**: 859
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 1 | 9 | 0 | 0 | 1 |
-| last60d | 2026-10-12 | 1 | 1 | 9 | 0 | 1 | 1 |
-| 90d | 2026-09-12 | 1 | 1 | 9 | 0 | 2 | 1 |
-| last180d | 2026-06-14 | 2 | 6 | 10 | 0 | 2 | 13 |
-| 360d | 2025-12-16 | 6 | 11 | 13 | 1 | 4 | 23 |
-| last720d | 2024-12-21 | 6 | 13 | 13 | 2 | 5 | 42 |
+| 30d | 2026-11-12 | 1 | 1 | 9 | 0 | 1 | 1 |
+| last60d | 2026-10-13 | 1 | 1 | 9 | 0 | 2 | 1 |
+| 90d | 2026-09-13 | 1 | 1 | 9 | 0 | 3 | 1 |
+| last180d | 2026-06-15 | 2 | 6 | 10 | 0 | 3 | 13 |
+| 360d | 2025-12-17 | 6 | 11 | 13 | 1 | 5 | 23 |
+| last720d | 2024-12-22 | 6 | 13 | 13 | 2 | 6 | 42 |
 
 ## Release assets
 
@@ -87,4 +97,4 @@ Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:57:18Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:06:20Z._

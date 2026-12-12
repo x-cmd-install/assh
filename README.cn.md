@@ -24,6 +24,16 @@ x install assh
 | Dockerfile | 25 | 4 | 2 | 1 |
 | Sh | 23 | 2 | 11 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **3.5 / 10**
+
+评分最低的几项:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/17 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/moul/assh>
@@ -38,22 +48,22 @@ x install assh
 
 ## 流行度
 
-- **Star**: 3,234 · **Fork**: 160 · **开放 issue**: 252 · **贡献者**: 47
+- **Star**: 3,234 · **Fork**: 160 · **开放 issue**: 253 · **贡献者**: 47
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 259 · **开放 PR**: 13 · **已关闭 issue**: 154 · **开放 issue**: 98 · **提交数**: 859
+- **发布数**: 38 · **已合并 PR**: 259 · **开放 PR**: 13 · **已关闭 issue**: 154 · **开放 issue**: 99 · **提交数**: 859
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 1 | 9 | 0 | 0 | 1 |
-| last60d | 2026-10-12 | 1 | 1 | 9 | 0 | 1 | 1 |
-| 90d | 2026-09-12 | 1 | 1 | 9 | 0 | 2 | 1 |
-| last180d | 2026-06-14 | 2 | 6 | 10 | 0 | 2 | 13 |
-| 360d | 2025-12-16 | 6 | 11 | 13 | 1 | 4 | 23 |
-| last720d | 2024-12-21 | 6 | 13 | 13 | 2 | 5 | 42 |
+| 30d | 2026-11-12 | 1 | 1 | 9 | 0 | 1 | 1 |
+| last60d | 2026-10-13 | 1 | 1 | 9 | 0 | 2 | 1 |
+| 90d | 2026-09-13 | 1 | 1 | 9 | 0 | 3 | 1 |
+| last180d | 2026-06-15 | 2 | 6 | 10 | 0 | 3 | 13 |
+| 360d | 2025-12-17 | 6 | 11 | 13 | 1 | 5 | 23 |
+| last720d | 2024-12-22 | 6 | 13 | 13 | 2 | 6 | 42 |
 
 ## Release 资产
 
@@ -87,4 +97,4 @@ assh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T14:57:19Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:06:21Z._
