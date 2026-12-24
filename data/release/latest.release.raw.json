@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 780,
       "digest": "sha256:a9e4c7788af2c258c9676abd4aee84c799364e254994aeb006fe232a5e38c46d",
-      "download_count": 108,
+      "download_count": 109,
       "created_at": "2026-11-26T16:35:45Z",
       "updated_at": "2026-11-26T16:35:45Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8376198,
       "digest": "sha256:1c98bebe05251724693d6ae7ec911f62e16c955cc09453b14c6c29601b1a372b",
-      "download_count": 1042,
+      "download_count": 1090,
       "created_at": "2026-11-26T16:35:44Z",
       "updated_at": "2026-11-26T16:35:45Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7634742,
       "digest": "sha256:926effa94b2de72e168390ba2db8626b44c9176ed15a6af21b8bdb11fe643763",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-11-26T16:35:42Z",
       "updated_at": "2026-11-26T16:35:43Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_linux_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8400109,
       "digest": "sha256:d0b4e3eeed0ebc0285da39b6d65b41110cff89c5957b946309026298288a5300",
-      "download_count": 76,
+      "download_count": 77,
       "created_at": "2026-11-26T16:35:44Z",
       "updated_at": "2026-11-26T16:35:44Z",
       "browser_download_url": "https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_amd64.tar.gz"
