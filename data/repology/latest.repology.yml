@@ -152,3 +152,40 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: vaur
+  srcname: assh
+  binname: assh
+  visiblename: assh
+  version: "2.3"
+  origversion: 2.3-1
+  status: outdated
+  summary: SSH client which uses SSL proxies to establish anonymous connections
+  maintainers:
+    - dragonlord@aur
+  licenses:
+    - GPL
+- repo: vaur
+  srcname: assh-bin
+  binname: assh-bin
+  visiblename: assh-bin
+  version: 2.17.4
+  origversion: 2.17.4-1
+  status: newest
+  summary: make your ssh client smarter
+  maintainers:
+    - exorcism@aur
+    - autoupdatebot@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: assh-git
+  binname: assh-git
+  visiblename: assh-git
+  version: 2.16.0.r0.g869f9789
+  origversion: 2.16.0.r0.g869f9789-1
+  status: rolling
+  summary: make your ssh client smarter https://manfred.life/assh
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
