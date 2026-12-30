@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-30 | 1 | 1 | 10 | 0 | 2 | 1 |
-| 90d | 2026-09-30 | 1 | 1 | 10 | 0 | 3 | 1 |
-| last180d | 2026-07-02 | 2 | 6 | 11 | 0 | 3 | 13 |
-| 360d | 2026-01-03 | 6 | 11 | 14 | 1 | 5 | 23 |
-| last720d | 2025-01-08 | 6 | 13 | 14 | 2 | 6 | 42 |
+| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-31 | 1 | 1 | 10 | 0 | 2 | 1 |
+| 90d | 2026-10-01 | 1 | 1 | 10 | 0 | 2 | 1 |
+| last180d | 2026-07-03 | 2 | 6 | 11 | 0 | 3 | 13 |
+| 360d | 2026-01-04 | 6 | 11 | 14 | 1 | 5 | 23 |
+| last720d | 2025-01-09 | 6 | 13 | 14 | 2 | 6 | 42 |
 
 ## Release assets
 
@@ -79,15 +79,6 @@ Lowest-scoring checks:
 | [assh_2.17.4_windows_amd64.tar.gz](https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_amd64.tar.gz) | 8.0 MiB | `native/win/x64` |
 | [assh_2.17.4_windows_arm64.tar.gz](https://github.com/moul/assh/releases/download/v2.17.4/assh_2.17.4_windows_arm64.tar.gz) | 7.3 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/assh). **4** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.17.4` | ✅ latest |
-| Nix unstable | `2.17.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `assh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +88,4 @@ Install metadata for assh lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:11Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:03:31Z._
